@@ -2,6 +2,14 @@
 
 Make 60–75 s vertical cartoon survival shorts, like the "Car in Lake" example, using only **Claude Code** and code on your own computer. No AI video generator, no stock footage.
 
+## Easiest way: paste the link into Claude
+1. Copy this repo link: `https://github.com/brionesdenver1-sketch/cartoon-survival-shorts-kit`
+2. Open Claude and paste it with this message:
+   > Read this repo, especially MASTER_PROMPT.md and PLAYBOOK.md, and help me make my first short with it. My channel: ___. Topic: ___. Character: ___.
+3. Claude reads the kit, pitches topics, writes the script, and walks you through every step.
+
+Rendering the actual video needs code running on a computer. In Claude chat, Claude will tell you when you reach that step. The smoothest way is the **Code** tab in the Claude desktop app (Mac/Windows), which can run the render on your own computer. It's still just Claude.
+
 ## What's inside
 | File | What it is |
 |---|---|
