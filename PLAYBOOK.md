@@ -1,6 +1,6 @@
 # PLAYBOOK: cartoon survival shorts with Claude only
 
-This is the rulebook behind "Car in Lake" (Stay Alive Minute, v8.3). It took 8+ versions. Every rule here comes from a real mistake that was fixed. `MASTER_PROMPT.md` tells Claude to follow this file.
+This is the rulebook behind the "Car in Lake" example short (v8.3). It took 8+ versions. Every rule here comes from a real mistake that was fixed. `MASTER_PROMPT.md` tells Claude to follow this file.
 
 Contents
 1. Tools and setup
@@ -55,7 +55,7 @@ Structure (160–200 words → 60–70 s at natural speed):
 | 9 | **The fix as short commands**, 1–4 words each | "Seatbelt. Off. Window. Down. Won't open? Break it. Side window, near the corner." |
 | 10 | **Payoff** | "Twenty seconds later, the car is gone. Everyone is on the shore." |
 | 11 | **Callback** to the gag | "They still asked which lake." |
-| 12 | **CTA** | "Send this to someone who drives with their kids. And follow Stay Alive Minute, because one minute is all you get." |
+| 12 | **CTA** | "Send this to someone who drives with their kids. And follow [YOUR CHANNEL], because one minute is all you get." |
 
 Script rules
 - Facts from official sources only, with links in `facts.md`. Hard numbers beat adjectives ("6 inches knocks you over").

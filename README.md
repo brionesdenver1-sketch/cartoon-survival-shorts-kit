@@ -1,6 +1,6 @@
 # Cartoon Survival Shorts Kit (Claude only)
 
-Make 60–75 s vertical cartoon survival shorts, like "Car in Lake" from Stay Alive Minute, using only **Claude Code** and code on your own computer. No AI video generator, no stock footage.
+Make 60–75 s vertical cartoon survival shorts, like the "Car in Lake" example, using only **Claude Code** and code on your own computer. No AI video generator, no stock footage.
 
 ## What's inside
 | File | What it is |
@@ -27,4 +27,4 @@ Make 60–75 s vertical cartoon survival shorts, like "Car in Lake" from Stay Al
 
 ## Credits and license
 - The animation pipeline builds on the open-source "Claude Animated Shorts" skill (MIT, github.com/mromidev/claude-animated-shorts). See `code/LICENSE-claude-animated-shorts`.
-- The kit docs and the Car in Lake code are shared by Stay Alive Minute. Characters (Dave and family) and scripts are Stay Alive Minute's. Please make your own characters for your channel.
+- The example characters (Dave and family) and scripts are for learning. Please make your own characters and stories for your channel.

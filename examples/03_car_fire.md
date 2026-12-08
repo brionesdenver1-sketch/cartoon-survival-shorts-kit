@@ -15,4 +15,4 @@ Stay clear of traffic. Get behind the guardrail. Then call 911.
 Whatever is still inside, stays inside. Firefighters say it plainly. Never go back to a burning car.
 Not for the bag. Not for the laptop. Not even for the cake.
 The cake did not make it. Dave did.
-Send this to someone with a long commute. And follow Stay Alive Minute, because one minute is all you get.
+Send this to someone with a long commute. And follow [YOUR CHANNEL], because one minute is all you get.

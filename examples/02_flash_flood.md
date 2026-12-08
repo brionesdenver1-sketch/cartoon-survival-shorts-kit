@@ -15,4 +15,4 @@ More than half of flood deaths start when someone drives or walks into floodwate
 Turn around. Don't drown.
 Dave got rescued off his roof an hour later.
 The truck is still flood-proof. Somewhere. Downstream.
-Send this to the friend who says it's just a puddle. And follow Stay Alive Minute, because one minute is all you get.
+Send this to the friend who says it's just a puddle. And follow [YOUR CHANNEL], because one minute is all you get.

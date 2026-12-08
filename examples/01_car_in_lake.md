@@ -21,4 +21,4 @@ Twenty seconds later, the car is gone. Everyone is on the shore.
 And the 911 call? Dave made it from the shore.
 They still asked which lake.
 
-Send this to someone who drives with their kids. And follow Stay Alive Minute, because one minute is all you get.
+Send this to someone who drives with their kids. And follow [YOUR CHANNEL], because one minute is all you get.
