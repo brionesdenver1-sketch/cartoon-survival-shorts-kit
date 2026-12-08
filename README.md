@@ -1,38 +1,21 @@
-# Cartoon Survival Shorts Kit (Claude only)
+# Cartoon survival shorts kit (code only)
 
-Make 60–75 s vertical cartoon survival shorts, like the "Car in Lake" example, using only **Claude Code** and code on your own computer. No AI video generator, no stock footage.
+Remotion 4 + three.js / React Three Fiber. Flat 2D character cards in a 3D toon world, 1080x1920, 30 fps.
 
-## Easiest way: paste the link into Claude
-1. Copy this repo link: `https://github.com/brionesdenver1-sketch/cartoon-survival-shorts-kit`
-2. Open Claude and paste it with this message:
-   > Read this repo, especially MASTER_PROMPT.md and PLAYBOOK.md, and help me make my first short with it. My channel: ___. Topic: ___. Character: ___.
-3. Claude reads the kit, pitches topics, writes the script, and walks you through every step.
+## Contents
+- `src/index.ts`, `src/Root.tsx`: the compositions (`LakeShort` = Car in Lake v8.3, `FloodShort` = Flash Flood, `BridgeShort`).
+- `src/videos/lake/`: Car in Lake (story.ts = shots, cameras and timing; world.ts; cast.ts; Overlay.ts = audio and captions).
+- `src/videos/flood/`: Flash Flood, built the same way.
+- `src/videos/bridge/`: the shared look modules (ink, lens blur, grade, toon characters, paint) that the others import.
+- `scripts/`: `lake-stills.mjs` (stills), `short_qa.py` (frame-by-frame glitch and loudness QA), `sbs_sheet.py` (side-by-side sheets), `master_audio.sh` (-14.5 LUFS master), `vo_*.py` / `vo3_build.py` (voice timing tools), `look_metrics.py`.
 
-Rendering the actual video needs code running on a computer. In Claude chat, Claude will tell you when you reach that step. The smoothest way is the **Code** tab in the Claude desktop app (Mac/Windows), which can run the render on your own computer. It's still just Claude.
+## Not included
+`node_modules/`, `public/` (voice, music, SFX, textures), renders, keys. Put your own audio in `public/<name>/` with the file names that the `Overlay.ts` files list.
 
-## What's inside
-| File | What it is |
-|---|---|
-| `MASTER_PROMPT.md` | **Start here.** Fill in 4 blanks, paste it into Claude Code, and it runs the whole pipeline with you. |
-| `PLAYBOOK.md` | The full rulebook: script formula, VO, shot rules, look, characters, props, sound, QA, publishing, and every lesson learned from 8+ versions. |
-| `examples/` | 3 finished scripts in the house formula (lake, flash flood, car fire). |
-| `code/` | The working Remotion + three.js project that rendered Car in Lake v8.3 (world, characters, props, captions, audio, QA scripts). |
-
-## Quick start
-1. Install Claude Code (desktop app or CLI), Node 18+, Python 3.9+ and ffmpeg.
-2. Make a folder, put this kit in it, and open Claude Code there.
-3. Open `MASTER_PROMPT.md`, fill in the `[[ ]]` blanks, and paste it into Claude.
-4. Approve the script, then the stills. Claude renders, checks and gives you the MP4 plus a title, description and tags.
-
-## What you need
-- A Mac or PC (a MacBook Air works; a render takes ~6 min).
-- Optional: an ElevenLabs account connected to Claude for the voice. Any TTS works if you drop the file in.
-
-## Rules of the kit
-- Your story, your characters, your voice. Use reference shorts only to measure the look; never copy or re-upload them.
-- No voice clones of real people. No copyrighted music.
-- Claude never enters your passwords or API keys and never posts without your yes.
-
-## Credits and license
-- The animation pipeline builds on the open-source "Claude Animated Shorts" skill (MIT, github.com/mromidev/claude-animated-shorts). See `code/LICENSE-claude-animated-shorts`.
-- The example characters (Dave and family) and scripts are for learning. Please make your own characters and stories for your channel.
+## Use
+```
+npm install
+INPUT_PROPS='{"noCaps":true}' COMP=FloodShort node scripts/lake-stills.mjs out/x_ 100,400 0.5
+npx remotion render src/index.ts FloodShort out/flood.mp4 --gl=angle --concurrency=4
+bash scripts/master_audio.sh in.mp4 out.mp4
+```
